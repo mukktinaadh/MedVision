@@ -153,16 +153,7 @@ See `SAFETY.md` for complete guidelines on:
 - Clinical validation needs
 - Regulatory considerations
 
-## Citation
 
-```bibtex
-@software{medvision2024,
-  title={MedVision: Multimodal Medical Report Analyzer},
-  author={Your Name},
-  year={2024},
-  url={https://github.com/yourusername/medvision}
-}
-```
 
 ## License
 
