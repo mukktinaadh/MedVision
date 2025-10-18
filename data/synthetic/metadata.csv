@@ -1,0 +1,101 @@
+image_id,image_path,condition,clinical_notes,split
+sample_0000,images/sample_0000.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,train
+sample_0001,images/sample_0001.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,train
+sample_0002,images/sample_0002.png,Atelectasis,Post-operative day 3 status-post abdominal surgery. Decreased breath sounds in right lower lobe. Splinting due to incisional pain. Shallow breathing noted.,train
+sample_0003,images/sample_0003.png,Effusion,Patient with known CHF presenting with progressive dyspnea over 2 weeks. Bilateral lower extremity edema noted. JVP elevated. Reduced breath sounds at both lung bases.,train
+sample_0004,images/sample_0004.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,train
+sample_0005,images/sample_0005.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0006,images/sample_0006.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,val
+sample_0007,images/sample_0007.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,train
+sample_0008,images/sample_0008.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0009,images/sample_0009.png,Effusion,58-year-old male with cirrhosis. Increased abdominal girth and new shortness of breath. Dullness to percussion at right base. Decreased tactile fremitus.,train
+sample_0010,images/sample_0010.png,Pneumonia,"Post-operative patient, day 7. Developed fever overnight. Productive cough with green sputum. Chest pain with deep inspiration. Recent immobilization.",train
+sample_0011,images/sample_0011.png,Cardiomegaly,Presenting with fatigue and orthopnea. Three-pillow orthopnea reported. Bilateral lower extremity pitting edema. S3 gallop heard on cardiac auscultation.,train
+sample_0012,images/sample_0012.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,train
+sample_0013,images/sample_0013.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,test
+sample_0014,images/sample_0014.png,Cardiomegaly,72-year-old with history of myocardial infarction 5 years ago. Known dilated cardiomyopathy. NYHA class II heart failure. Ejection fraction 35% on recent echo.,train
+sample_0015,images/sample_0015.png,Cardiomegaly,"Patient with long-standing hypertension (20 years), poorly controlled. Presents for routine follow-up. Currently on lisinopril and metoprolol. Mild dyspnea on exertion.",train
+sample_0016,images/sample_0016.png,Cardiomegaly,History of aortic stenosis. Progressive exertional dyspnea. Chest pressure with activity. Syncope episode 2 weeks ago.,train
+sample_0017,images/sample_0017.png,Effusion,58-year-old male with cirrhosis. Increased abdominal girth and new shortness of breath. Dullness to percussion at right base. Decreased tactile fremitus.,train
+sample_0018,images/sample_0018.png,Atelectasis,Prolonged bed rest due to hip fracture. Decreased mobility. New onset mild dyspnea. Diminished breath sounds at left base. Low-grade fever.,test
+sample_0019,images/sample_0019.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0020,images/sample_0020.png,Cardiomegaly,"Patient with long-standing hypertension (20 years), poorly controlled. Presents for routine follow-up. Currently on lisinopril and metoprolol. Mild dyspnea on exertion.",train
+sample_0021,images/sample_0021.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0022,images/sample_0022.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0023,images/sample_0023.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,test
+sample_0024,images/sample_0024.png,Pneumonia,"65-year-old male with 5-day history of fever (101°F), productive cough with yellow sputum, and pleuritic chest pain. Crackles heard on auscultation of right lower lobe.",train
+sample_0025,images/sample_0025.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0026,images/sample_0026.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",val
+sample_0027,images/sample_0027.png,Pneumonia,"72-year-old female with worsening cough, fever for 3 days, and shortness of breath. History of COPD. Oxygen saturation 89% on room air. Rhonchi noted bilaterally.",train
+sample_0028,images/sample_0028.png,Pneumonia,"Patient presents with acute onset dyspnea, fever, and chills. Temperature 102.3°F. Decreased breath sounds and dullness to percussion in left base. WBC elevated at 15,000.",train
+sample_0029,images/sample_0029.png,Effusion,History of metastatic lung cancer. New complaint of dyspnea on exertion. Pleuritic chest pain right-sided. Weight loss of 10 lbs in past month.,train
+sample_0030,images/sample_0030.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0031,images/sample_0031.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",test
+sample_0032,images/sample_0032.png,Cardiomegaly,Presenting with fatigue and orthopnea. Three-pillow orthopnea reported. Bilateral lower extremity pitting edema. S3 gallop heard on cardiac auscultation.,train
+sample_0033,images/sample_0033.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",train
+sample_0034,images/sample_0034.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,val
+sample_0035,images/sample_0035.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0036,images/sample_0036.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",test
+sample_0037,images/sample_0037.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0038,images/sample_0038.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",test
+sample_0039,images/sample_0039.png,Cardiomegaly,History of aortic stenosis. Progressive exertional dyspnea. Chest pressure with activity. Syncope episode 2 weeks ago.,test
+sample_0040,images/sample_0040.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0041,images/sample_0041.png,Effusion,Patient with known CHF presenting with progressive dyspnea over 2 weeks. Bilateral lower extremity edema noted. JVP elevated. Reduced breath sounds at both lung bases.,train
+sample_0042,images/sample_0042.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0043,images/sample_0043.png,Effusion,Post-pneumonia patient with persistent dyspnea. Temperature normal. Decreased breath sounds left base. No improvement with antibiotics.,train
+sample_0044,images/sample_0044.png,Effusion,Post-pneumonia patient with persistent dyspnea. Temperature normal. Decreased breath sounds left base. No improvement with antibiotics.,train
+sample_0045,images/sample_0045.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0046,images/sample_0046.png,Pneumonia,"72-year-old female with worsening cough, fever for 3 days, and shortness of breath. History of COPD. Oxygen saturation 89% on room air. Rhonchi noted bilaterally.",val
+sample_0047,images/sample_0047.png,Effusion,History of metastatic lung cancer. New complaint of dyspnea on exertion. Pleuritic chest pain right-sided. Weight loss of 10 lbs in past month.,test
+sample_0048,images/sample_0048.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",test
+sample_0049,images/sample_0049.png,Atelectasis,Post-operative day 3 status-post abdominal surgery. Decreased breath sounds in right lower lobe. Splinting due to incisional pain. Shallow breathing noted.,train
+sample_0050,images/sample_0050.png,Pneumonia,"65-year-old male with 5-day history of fever (101°F), productive cough with yellow sputum, and pleuritic chest pain. Crackles heard on auscultation of right lower lobe.",train
+sample_0051,images/sample_0051.png,Cardiomegaly,"Patient with long-standing hypertension (20 years), poorly controlled. Presents for routine follow-up. Currently on lisinopril and metoprolol. Mild dyspnea on exertion.",train
+sample_0052,images/sample_0052.png,Pneumonia,"Patient presents with acute onset dyspnea, fever, and chills. Temperature 102.3°F. Decreased breath sounds and dullness to percussion in left base. WBC elevated at 15,000.",train
+sample_0053,images/sample_0053.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,train
+sample_0054,images/sample_0054.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,train
+sample_0055,images/sample_0055.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0056,images/sample_0056.png,Pneumonia,"Patient presents with acute onset dyspnea, fever, and chills. Temperature 102.3°F. Decreased breath sounds and dullness to percussion in left base. WBC elevated at 15,000.",train
+sample_0057,images/sample_0057.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,train
+sample_0058,images/sample_0058.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,train
+sample_0059,images/sample_0059.png,Cardiomegaly,"Patient with long-standing hypertension (20 years), poorly controlled. Presents for routine follow-up. Currently on lisinopril and metoprolol. Mild dyspnea on exertion.",train
+sample_0060,images/sample_0060.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",train
+sample_0061,images/sample_0061.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,train
+sample_0062,images/sample_0062.png,Effusion,58-year-old male with cirrhosis. Increased abdominal girth and new shortness of breath. Dullness to percussion at right base. Decreased tactile fremitus.,train
+sample_0063,images/sample_0063.png,Effusion,58-year-old male with cirrhosis. Increased abdominal girth and new shortness of breath. Dullness to percussion at right base. Decreased tactile fremitus.,train
+sample_0064,images/sample_0064.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0065,images/sample_0065.png,Pneumonia,"65-year-old male with 5-day history of fever (101°F), productive cough with yellow sputum, and pleuritic chest pain. Crackles heard on auscultation of right lower lobe.",train
+sample_0066,images/sample_0066.png,Cardiomegaly,Presenting with fatigue and orthopnea. Three-pillow orthopnea reported. Bilateral lower extremity pitting edema. S3 gallop heard on cardiac auscultation.,train
+sample_0067,images/sample_0067.png,Effusion,58-year-old male with cirrhosis. Increased abdominal girth and new shortness of breath. Dullness to percussion at right base. Decreased tactile fremitus.,train
+sample_0068,images/sample_0068.png,Atelectasis,Post-operative day 3 status-post abdominal surgery. Decreased breath sounds in right lower lobe. Splinting due to incisional pain. Shallow breathing noted.,train
+sample_0069,images/sample_0069.png,Pneumonia,"72-year-old female with worsening cough, fever for 3 days, and shortness of breath. History of COPD. Oxygen saturation 89% on room air. Rhonchi noted bilaterally.",test
+sample_0070,images/sample_0070.png,Atelectasis,Prolonged bed rest due to hip fracture. Decreased mobility. New onset mild dyspnea. Diminished breath sounds at left base. Low-grade fever.,train
+sample_0071,images/sample_0071.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,train
+sample_0072,images/sample_0072.png,Pneumonia,"Post-operative patient, day 7. Developed fever overnight. Productive cough with green sputum. Chest pain with deep inspiration. Recent immobilization.",train
+sample_0073,images/sample_0073.png,Pneumonia,"65-year-old male with 5-day history of fever (101°F), productive cough with yellow sputum, and pleuritic chest pain. Crackles heard on auscultation of right lower lobe.",train
+sample_0074,images/sample_0074.png,Pneumonia,"72-year-old female with worsening cough, fever for 3 days, and shortness of breath. History of COPD. Oxygen saturation 89% on room air. Rhonchi noted bilaterally.",train
+sample_0075,images/sample_0075.png,Pneumonia,"Post-operative patient, day 7. Developed fever overnight. Productive cough with green sputum. Chest pain with deep inspiration. Recent immobilization.",train
+sample_0076,images/sample_0076.png,Effusion,History of metastatic lung cancer. New complaint of dyspnea on exertion. Pleuritic chest pain right-sided. Weight loss of 10 lbs in past month.,train
+sample_0077,images/sample_0077.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0078,images/sample_0078.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0079,images/sample_0079.png,Atelectasis,Post-operative day 3 status-post abdominal surgery. Decreased breath sounds in right lower lobe. Splinting due to incisional pain. Shallow breathing noted.,val
+sample_0080,images/sample_0080.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,val
+sample_0081,images/sample_0081.png,Pneumonia,"Post-operative patient, day 7. Developed fever overnight. Productive cough with green sputum. Chest pain with deep inspiration. Recent immobilization.",train
+sample_0082,images/sample_0082.png,Pneumonia,"Patient presents with acute onset dyspnea, fever, and chills. Temperature 102.3°F. Decreased breath sounds and dullness to percussion in left base. WBC elevated at 15,000.",train
+sample_0083,images/sample_0083.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0084,images/sample_0084.png,Effusion,History of metastatic lung cancer. New complaint of dyspnea on exertion. Pleuritic chest pain right-sided. Weight loss of 10 lbs in past month.,train
+sample_0085,images/sample_0085.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0086,images/sample_0086.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",test
+sample_0087,images/sample_0087.png,Effusion,Post-pneumonia patient with persistent dyspnea. Temperature normal. Decreased breath sounds left base. No improvement with antibiotics.,train
+sample_0088,images/sample_0088.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",test
+sample_0089,images/sample_0089.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0090,images/sample_0090.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,val
+sample_0091,images/sample_0091.png,Normal,Asymptomatic screening exam. Physical examination unremarkable. No respiratory distress noted. Clear breath sounds bilaterally.,train
+sample_0092,images/sample_0092.png,Atelectasis,Prolonged bed rest due to hip fracture. Decreased mobility. New onset mild dyspnea. Diminished breath sounds at left base. Low-grade fever.,train
+sample_0093,images/sample_0093.png,Effusion,History of metastatic lung cancer. New complaint of dyspnea on exertion. Pleuritic chest pain right-sided. Weight loss of 10 lbs in past month.,train
+sample_0094,images/sample_0094.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0095,images/sample_0095.png,Atelectasis,Patient with rib fractures from motor vehicle accident. Pleuritic chest pain. Reluctance to take deep breaths. Reduced chest wall excursion on left.,train
+sample_0096,images/sample_0096.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",test
+sample_0097,images/sample_0097.png,Normal,"Follow-up imaging. Patient reports feeling well. No cough, fever, or dyspnea. Vital signs stable.",train
+sample_0098,images/sample_0098.png,Normal,"Patient presents for routine chest X-ray. No acute complaints. Lungs are clear. No focal consolidation, effusion, or pneumothorax. Heart size normal.",train
+sample_0099,images/sample_0099.png,Atelectasis,Mucus plug suspected. History of asthma. Sudden onset shortness of breath. Wheezing noted. Peak flow reduced from baseline.,test

@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+venv/
+env/
+ENV/
+
+# Data
+data/raw/
+data/processed/
+*.dcm
+*.npy
+*.h5
+*.pkl
+
+# Models
+outputs/
+*.pth
+*.pt
+!models/README.md
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Logs
+*.log
+logs/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+.env
+data/models/*.safetensors
